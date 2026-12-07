@@ -2,10 +2,10 @@
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:baseForm="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J40/1.22.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J40/1.23.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J40/1.22.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/NAV_J40/1.23.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <import namespace="https://soap.api.nav.gov.hu/definitions/model/2.0/baseForm/1.0"
@@ -10471,23 +10471,6 @@
          <documentation>Pénzügyi biztosíték adatai</documentation>
       </annotation>
       <sequence>
-         <element name="Chain_header" minOccurs="0">
-            <annotation>
-               <documentation>Lánc nem ismétlődő elemei (felületen előtte vagy utána jelennek meg)</documentation>
-            </annotation>
-            <complexType>
-               <sequence>
-                  <element name="FieldGroup_120016"
-                           type="tns:FieldGroup_NAV_J40_120016_Type"
-                           minOccurs="0"
-                           meta:metaType="FieldGroupMetaType">
-                     <annotation>
-                        <documentation>Egyedi lánc eleme elől</documentation>
-                     </annotation>
-                  </element>
-               </sequence>
-            </complexType>
-         </element>
          <element name="Chain_elem" minOccurs="0" maxOccurs="99">
             <annotation>
                <documentation>Lánc ismétlődő elemei</documentation>
@@ -11123,27 +11106,6 @@
             <annotation>
                <documentation>(NAT_BIZT_EGYBANK.EVEGE)</documentation>
             </annotation>
-         </element>
-      </all>
-   </complexType>
-   <complexType name="FieldGroup_NAV_J40_120016_Type">
-      <annotation>
-         <documentation>Egyedi lánc eleme elől</documentation>
-      </annotation>
-      <all>
-         <element name="Field_0CXXXXB004A"
-                  minOccurs="0"
-                  meta:metaType="FieldMetaType">
-            <annotation>
-               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Lapszám (02_lapszam)</documentation>
-            </annotation>
-            <simpleType>
-               <restriction base="string">
-                  <minLength value="1"/>
-                  <maxLength value="2"/>
-                  <pattern value="[0-9]+"/>
-               </restriction>
-            </simpleType>
          </element>
       </all>
    </complexType>

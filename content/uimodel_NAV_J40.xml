@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_J40" info="Kérelem a Jöt. 18. § (12) bekezdése szerinti egy szállítmányra szóló jövedéki biztosíték teljesítésére" mainDocumentId="NAV_J40" major="1" minor="22" mukodesiMod="NORMAL" name="NAV_J40" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Kérelem a Jöt. 18. § (12) bekezdése szerinti egy szállítmányra szóló jövedéki biztosíték teljesítésére" webName="NAV_J40" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_J40" info="Kérelem a Jöt. 18. § (12) bekezdése szerinti egy szállítmányra szóló jövedéki biztosíték teljesítésére" mainDocumentId="NAV_J40" major="1" minor="23" mukodesiMod="NORMAL" name="NAV_J40" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Kérelem a Jöt. 18. § (12) bekezdése szerinti egy szállítmányra szóló jövedéki biztosíték teljesítésére" webName="NAV_J40" webOnell="false">
     <Form id="NAV_J40" name="NAV_J40" webDefaultLength="4" webInfo="Kérelem a Jöt. 18. § (12) bekezdése szerinti egy szállítmányra szóló jövedéki biztosíték teljesítésére" webName="NAV_J40">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -6141,83 +6141,83 @@
             <Msg>Csak azonosítás nélküli belépéskor tölthető! (Hibakód=&lt;118&gt;)</Msg>
         </Message>
         <Message id="2" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
+            <CalcId>13</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai]  A pénzügyi biztosíték érvényessége hibás.  (Hibakód=&lt;M023&gt;)</Msg>
         </Message>
         <Message id="3" msgLevel="fatalerror">
-            <CalcId>101001</CalcId>
+            <CalcId>14</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Az adószám, vagy az adóazonosító jel, vagy a közösségi adószám mezők  közül az egyik kitöltése kötelező.  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
         <Message id="4" msgLevel="fatalerror">
-            <CalcId>101002</CalcId>
+            <CalcId>26</CalcId>
             <Msg>[Felájánlott biztosíték adatai/Pénzügyi biztosíték adatai] A "Pénzügyi biztosítékot nyújtó bankszámlaszáma" vagy a "Pénzügyi biztosítékot nyújtó külföldi bankszámlaszáma (IBAN)" mező közül az egyik kitöltése kötelező.  (Hibakód=&lt;M024&gt;)</Msg>
         </Message>
         <Message id="5" msgLevel="fatalerror">
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <CalcId>101033</CalcId>
-            <CalcId>101034</CalcId>
-            <CalcId>101035</CalcId>
-            <CalcId>101036</CalcId>
-            <CalcId>101037</CalcId>
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai] Minden adat megadása kötelező!   (Hibakód=&lt;M038&gt;)</Msg>
         </Message>
         <Message id="6" msgLevel="fatalerror">
-            <CalcId>101042</CalcId>
+            <CalcId>85</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai] Ú kérelemkor a mezőcsoportokban található " összege" mezők közzül legalább egyet ki kell tölteni (Hibakód=&lt;M004&gt;)</Msg>
         </Message>
         <Message id="7" msgLevel="fatalerror">
-            <CalcId>101043</CalcId>
+            <CalcId>86</CalcId>
             <Msg>[Azonosító adatok/Adózó adatai]A biztosíték kedvezményezett adószámát vagy adóazonosító jelét meg kell adni.  (Hibakód=&lt;M005&gt;)</Msg>
         </Message>
         <Message id="8" msgLevel="fatalerror">
-            <CalcId>101044</CalcId>
+            <CalcId>99</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Egy pénzügyi biztosíték azonosítót csak egyszer lehet beírni.  (Hibakód=&lt;M025&gt;)</Msg>
         </Message>
         <Message id="9" msgLevel="fatalerror">
-            <CalcId>101045</CalcId>
+            <CalcId>100</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Pénzügyi biztosíték adatai] Egy módosított pénzügyi biztosíték azonosítót csak egyszer lehet beírni.   (Hibakód=&lt;M026&gt;)</Msg>
         </Message>
         <Message id="10" msgLevel="fatalerror">
-            <CalcId>101046</CalcId>
+            <CalcId>101</CalcId>
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai]  Egy kezességvállalási engedélyszám csak egyszer szerepelhet.  (Hibakód=&lt;M039&gt;)</Msg>
         </Message>
         <Message id="11" msgLevel="error">
-            <CalcId>101047</CalcId>
-            <CalcId>100002</CalcId>
-            <CalcId>100003</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
         <Message id="12" msgLevel="fatalerror">
@@ -6367,7 +6367,7 @@
             <Msg>[Felajánlott biztosíték adatai/Készfizető kezesség adatai]  Kezességválllalási engedélyszám hibás!  (Hibakód=&lt;M040&gt;)</Msg>
         </Message>
         <Message id="39" msgLevel="error">
-            <CalcId>100004</CalcId>
+            <CalcId>100043</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120002</SearchFieldGroupId>
